@@ -1,0 +1,94 @@
+baseURL = "https://dcdreamy-code.github.io/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "Charlie.D | AI Builder & Developer Advocate"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  author = "Charlie.D"
+  description = "金融从业者 × AI工具链构建者。用AI把工作效率提升10倍，教更多中文开发者。"
+  keywords = ["AI", "Developer Advocate", "自动化", "Python", "LLM", "开发者工具"]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/dcdreamy-code"
+
+  [[params.socialIcons]]
+    name = "twitter"
+    url = "https://x.com/your_handle"
+
+[params.homeInfoParams]
+  Title = "Hi, I'm Charlie.D 👋"
+  Content = """
+  **金融从业者 × AI工具链构建者**
+
+  我用AI把金融日报从2小时缩短到5分钟，构建了220+个自动化工具。
+
+  这里分享：AI工具实战、开发者效率、自动化工作流、中文开发者社区。
+
+  🚀 **核心项目：** md2wechat | Info Stream | Hermes Agent Skills
+  """
+
+  [[params.homeInfoParams.buttons]]
+    name = "📂 看看我的项目"
+    url = "/projects/"
+
+  [[params.homeInfoParams.buttons]]
+    name = "📝 读读我的博客"
+    url = "/posts/"
+
+[[menu.main]]
+  identifier = "posts"
+  name = "📝 博客"
+  url = "/posts/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "projects"
+  name = "🚀 项目"
+  url = "/projects/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "about"
+  name = "👤 关于我"
+  url = "/about/"
+  weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true
+    style = "dracula"
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[sitemap]
+  changefreq = "weekly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+[minify]
+  disableXML = true
+  minifyOutput = true

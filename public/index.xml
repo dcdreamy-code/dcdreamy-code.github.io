@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Charlie.D | AI Builder &amp; Developer Advocate</title>
+    <link>https://dcdreamy-code.github.io/</link>
+    <description>Recent content on Charlie.D | AI Builder &amp; Developer Advocate</description>
+    <generator>Hugo</generator>
+    <language>zh-cn</language>
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://dcdreamy-code.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🚀 我的项目</title>
+      <link>https://dcdreamy-code.github.io/projects/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://dcdreamy-code.github.io/projects/</guid>
+      <description>&lt;h2 id=&#34;核心项目&#34;&gt;核心项目&lt;/h2&gt;
+&lt;p&gt;我构建了一系列AI驱动的自动化工具，覆盖金融内容、开发者效率、信息管理等领域。&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-md2wechat&#34;&gt;📝 md2wechat&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Markdown转微信公众号CLI工具&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;用Markdown写公众号文章，像发朋友圈一样简单。支持API和AI两种转换模式，一键推送到微信草稿箱。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;技术栈：&lt;/strong&gt; Go, CLI, WeChat API&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;功能：&lt;/strong&gt; Markdown转换、AI去痕、风格写作、草稿推送&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GitHub：&lt;/strong&gt; &lt;a href=&#34;https://github.com/geekjourneyx/md2wechat&#34;&gt;geekjourneyx/md2wechat&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-info-stream&#34;&gt;🌊 Info Stream&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;个人信息流与AI摘要系统&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从多个RSS源获取信息，通过AI自动分析、总结和整理，生成结构化的日报和周报。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;技术栈：&lt;/strong&gt; Python, LLM, RSS, Telegram Bot, Obsidian&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;功能：&lt;/strong&gt; 多源聚合、AI分析、自动报告、Telegram推送、知识库导出&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;特色：&lt;/strong&gt; 48小时内容保鲜+跨天去重&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-指数地图&#34;&gt;🗺️ 指数地图&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;基金指数数据可视化地图&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;把枯燥的指数估值数据变成一张直观的可视化地图，支持飞书自动推送。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;技术栈：&lt;/strong&gt; Python, Matplotlib, Pandas, 飞书API&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;功能：&lt;/strong&gt; PE/PB/股息率/ROE一图呈现、养老金数据看板&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;特色：&lt;/strong&gt; Excel数据驱动，更新方便&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-投顾日报自动化&#34;&gt;📊 投顾日报自动化&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;金融日报全流程自动化&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;从数据采集、处理、生成到推送的端到端自动化系统。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;技术栈：&lt;/strong&gt; Python, Wind API, 飞书, CRM&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;功能：&lt;/strong&gt; 数据采集→审核→生成→推送→CRM发布&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;效率：&lt;/strong&gt; 从2小时缩短到5分钟&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-mimo语音克隆&#34;&gt;🎤 MiMo语音克隆&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;基于小米MiMo API的语音克隆工具&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;提供一段音频样本，复刻音色并用该音色说任意文本。&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;技术栈：&lt;/strong&gt; Python, 小米MiMo API&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;功能：&lt;/strong&gt; 音色克隆、长文本分段、数字转换、并行生成&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;输出：&lt;/strong&gt; WAV/MP3格式&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-小红书卡片生成器&#34;&gt;📱 小红书卡片生成器&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;小红书爆款图文自动生成系统&lt;/strong&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>关于我</title>
+      <link>https://dcdreamy-code.github.io/about/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://dcdreamy-code.github.io/about/</guid>
+      <description>&lt;h2 id=&#34;-hi-im-charlied&#34;&gt;👋 Hi, I&amp;rsquo;m Charlie.D&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;金融从业者 × AI工具链构建者 × Developer Advocate&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;我是一名金融行业从业者，同时也是一个AI工具的狂热构建者。我相信AI不是用来取代人的，而是用来放大人的能力的。&lt;/p&gt;
+&lt;h3 id=&#34;-我在做什么&#34;&gt;🎯 我在做什么&lt;/h3&gt;
+&lt;p&gt;我用AI把自己的工作效率提升了&lt;strong&gt;10倍&lt;/strong&gt;，然后把这套方法论变成了&lt;strong&gt;220+个可复用的自动化工具&lt;/strong&gt;，帮助更多中文开发者。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心理念：&lt;/strong&gt; &amp;ldquo;如果你每天重复做一件事超过3次，就应该把它自动化。&amp;rdquo;&lt;/p&gt;
+&lt;h3 id=&#34;-我构建的工具&#34;&gt;🛠️ 我构建的工具&lt;/h3&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;工具&lt;/th&gt;
+          &lt;th&gt;解决的问题&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;md2wechat&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;Markdown转微信公众号，告别排版烦恼&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;Info Stream&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;多源信息聚合+AI摘要，自动化信息管理&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;Hermes Agent Skills&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;220+个AI技能，覆盖金融/内容/自动化&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;指数地图&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;把枯燥的估值数据变成可视化地图&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;投顾日报自动化&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;从数据采集到推送的全流程自动化&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;&lt;strong&gt;MiMo语音克隆&lt;/strong&gt;&lt;/td&gt;
+          &lt;td&gt;5分钟复刻你的声音&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h3 id=&#34;-我的技术栈&#34;&gt;💡 我的技术栈&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;语言：&lt;/strong&gt; Python, Go, JavaScript/TypeScript&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI/LLM：&lt;/strong&gt; OpenAI API, LangChain, DSPy, vLLM&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;自动化：&lt;/strong&gt; Cron, Launchd, GitHub Actions&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;数据：&lt;/strong&gt; Pandas, OpenPyXL, Wind API&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;平台：&lt;/strong&gt; 飞书, 微信, Telegram, 知识星球&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;工具：&lt;/strong&gt; Hugo, Playwright, Scrapling&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-联系我&#34;&gt;📫 联系我&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;GitHub：&lt;/strong&gt; &lt;a href=&#34;https://github.com/dcdreamy-code&#34;&gt;dcdreamy-code&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Twitter：&lt;/strong&gt; &lt;a href=&#34;https://x.com/your_handle&#34;&gt;@your_handle&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;邮箱：&lt;/strong&gt; &lt;a href=&#34;mailto:your@email.com&#34;&gt;your@email.com&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&amp;ldquo;The best way to predict the future is to build it.&amp;rdquo; — Alan Kay&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>我如何用AI把金融日报从2小时缩短到5分钟</title>
+      <link>https://dcdreamy-code.github.io/posts/ai-financial-report-automation/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://dcdreamy-code.github.io/posts/ai-financial-report-automation/</guid>
+      <description>一个金融从业者的AI自动化实战：从数据采集到飞书推送的全流程自动化</description>
+    </item>
+  </channel>
+</rss>
